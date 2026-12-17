@@ -187,7 +187,7 @@ importers:
     devDependencies:
       '@notionhq/client':
         specifier: ^5.6.0
-        version: 5.35.0
+        version: 5.35.2
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.12
@@ -244,8 +244,8 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
 
-  '@notionhq/client@5.35.0':
-    resolution: {integrity: sha512-9Kna/zbrN6F3cL7+JNd22klVvnmZMFnQj2qN1MgWVs8cIwVDN04cU4lrbknsTevYMcBCotEQ1mK3xJYPIXdaDw==}
+  '@notionhq/client@5.35.2':
+    resolution: {integrity: sha512-XMAfUEN6u7f2do0cGiychw7Eo5N883Gr8rpnegBIiuORvQV27O9Rm2Y3T0sv7g/qVZd6V1jWD9QDqgcLZqaMZw==}
     engines: {node: '>=22'}
 
   '@oxc-project/runtime@0.161.0':
@@ -1419,7 +1419,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@notionhq/client@5.35.0': {}
+  '@notionhq/client@5.35.2': {}
 
   '@oxc-project/runtime@0.161.0': {}
 
