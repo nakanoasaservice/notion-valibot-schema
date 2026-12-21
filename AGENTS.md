@@ -40,6 +40,7 @@ release. Add a tool name to select part of the graph. For example, run
 ## Dependency updates
 
 - Dependabot opens update PRs (`.github/dependabot.yml`). `.github/workflows/dependabot-triage.yml` enables auto-merge for patch/minor updates on versions >= 1.0; GitHub merges them once `Check` passes. Majors and 0.x minors are left for review.
+- `@types/node` major updates are ignored by Dependabot. Its major tracks the Node major: bump it by hand when the development Node version (`package.json#devEngines.runtime`) moves to a new Node major, never ahead of it.
 - Not managed by Dependabot: the Vite+ toolchain (`vite-plus`, `vite`). `vite-plus` and `vite` (an npm alias for `@voidzero-dev/vite-plus-core`) are pinned in the `catalog` of `pnpm-workspace.yaml`, and `vite` is forced via `overrides`. CI and publish workflows resolve the Vite+ version from the catalog automatically. Update the toolchain entries together and run `pnpm install` to refresh `pnpm-lock.yaml`.
 - Do not update `valibot` (also ignored in `dependabot.yml`): the dev dependency stays at the lowest supported peer version so tests cover it.
 - This is a library published to npm and JSR. `valibot` is a peer dependency: widen or raise `peerDependencies` only deliberately (it also sets the JSR import range), and treat any change to the public API or the peer range as a release-relevant change.

@@ -28,6 +28,10 @@ updates:
       - dependency-name: "@voidzero-dev/vite-plus-core"
       # Keep tests running against the lowest supported peer version.
       - dependency-name: "valibot"
+      # @types/node majors track Node majors. Bump it by hand together with the
+      # Node version used for development, not ahead of it.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     # Major updates are not grouped, so each major lands as its own PR.
     groups:
       production-minor-patch:
